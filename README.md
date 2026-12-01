@@ -52,6 +52,18 @@ Demo fintech para emitir facturas, aplicar pagos idempotentes con control de blo
 
 ---
 
+## End-to-End SQL & Data Analytics Case Studies (PostgreSQL 16)
+
+| Case study | Technical focus | Largest measured reduction with `EXPLAIN (ANALYZE, BUFFERS)` |
+|---|---|---:|
+| [Food Delivery Operations SQL](https://github.com/wipuchi-coder/food-delivery-operations-sql) | 120K orders · 3NF, 1NF cuisine normalization, star schema, YoY growth and Pareto analysis | 77.3% query latency |
+| [Olist E-Commerce Analytics](https://github.com/wipuchi-coder/olist-ecommerce-analytics) | 60K orders / 72K items · Star schema reconciliation, monthly cohort retention and `DENSE_RANK` | 42.8% query latency |
+| [Telco Churn SQL Analysis](https://github.com/wipuchi-coder/telco-churn-sql-analysis) | 80K customers · MRR leakage, `GROUPING SETS`, survival curves and partial index-only scans | 87.1% execution time |
+| [Financial Fraud SQL Rules](https://github.com/wipuchi-coder/financial-fraud-sql-rules) | 150K transactions · Card-testing velocity, rolling Z-score windows, impossible travel and precision/recall | 60.3% query latency |
+| [HR Attrition People Analytics](https://github.com/wipuchi-coder/hr-attrition-people-analytics) | 60K employees · Internal pay-gap percentiles, replacement cost modeling and attrition risk scoring | 75.1% query latency |
+
+---
+
 ## 📌 Pinned Projects
 
 | Proyecto | Descripción | Repositorio |
